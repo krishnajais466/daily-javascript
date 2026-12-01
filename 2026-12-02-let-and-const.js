@@ -2,14 +2,14 @@
 // let = a box whose value can change
 // const = a box whose value never changes
 
-let name = "Krishna";
-let age = 18;
+let price = 50;
+let stock = 10;
 
-const city = "Vasai";
+const shopName = "Fresh Mart";
 
-console.log(name);
-console.log(age);
-console.log(city);
+console.log(price);
+console.log(stock);
+console.log(shopName);
 
-age = 19; // age can change because it is let
-console.log(age);
+price = 60; // price can change because it is let
+console.log(price);
